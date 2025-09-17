@@ -1,0 +1,19 @@
+load_data:
+  train_path: "./data/train/"
+  test_path: "./data/test/"
+
+model:
+  embedding_dim: 100
+  hidden_dim: 128
+  output_dim: 3
+  dropout: 0.5
+  bidirectional: true
+
+training:
+  batch_size: 32
+  epochs: 10
+  learning_rate: 0.001
+
+inference:
+  model_path: "checkpoints/sentiment_model.pt"
+  vocab_path: "checkpoints/vocab.pt"
